@@ -38,7 +38,7 @@ At present, finding household service providers in Bangladesh often depends on w
 
 ##  User Interfaces Diagram
 - **Homeowner Flow on Emergency Request:**
-  ![Homeowner Flow](https://github.com/<username>/ShebaBondhu/blob/master/images/homeowner.png?raw=true)
+  ![Homeowner Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/HomeOwnerSos.jpg?raw=true)
 - **Service Provider Flow on Emergency Request:**
   ![Service Provider Flow](https://github.com/<username>/ShebaBondhu/blob/master/images/serviceprovider.png?raw=true)
 
