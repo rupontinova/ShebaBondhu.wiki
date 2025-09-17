@@ -4,7 +4,7 @@
 
 | SL No. | Team Members             | ID         | Role              | Contribution Focus         |
 |--------|------------------------|-------------|------------------|---------------------------|
-| 1      | Nafisa Anjum Kotha (K)  | 2154901047  | UI Design         | Overall coordination, UI flow |
+| 1      | Umme Nafisa Anjum Kotha (K)  | 2154901047  | UI Design         | Overall coordination, UI flow |
 | 2      | Jawad Anjum Fahim (JA)  | 2254901022  | Backend Developer | Booking & payment logic    |
 | 3      | Ruponti Muin Nova (RM)  | 2254901038  | Frontend Developer| Homepage & service search  |
 | 4      | Sadia Alam (SA)         | 2254901048  | QA / Documentation| Testing and wiki contributions |
@@ -31,12 +31,12 @@ At present, finding household service providers in Bangladesh often depends on w
 - Bright, friendly color palette with emphasis on trust and reliability (e.g., blue, green, white)  
 - Minimalist icons and illustrations representing household services  
 - Smooth navigation focused on ease of use for all age groups  
-## 2. Project Flow Screens
+## 2. Project Flow Diagram Documentation
 
 - **Project Flow Diagram:**
   ![Project Flow]()
 
-## 3. User interface
+##  User Interfaces Diagram
 - **Homeowner Flow on Emergency Request:**
   ![Homeowner Flow](https://github.com/<username>/ShebaBondhu/blob/master/images/homeowner.png?raw=true)
 - **Service Provider Flow on Emergency Request:**
