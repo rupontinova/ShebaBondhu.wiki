@@ -31,4 +31,28 @@ At present, finding household service providers in Bangladesh often depends on w
 - Bright, friendly color palette with emphasis on trust and reliability (e.g., blue, green, white)  
 - Minimalist icons and illustrations representing household services  
 - Smooth navigation focused on ease of use for all age groups  
+## 2. Project Flow Screens
+
+- **Project Flow Diagram:**
+  ![Project Flow]()
+
+## 3. User interface
+- **Homeowner Flow on Emergency Request:**
+  ![Homeowner Flow](https://github.com/<username>/ShebaBondhu/blob/master/images/homeowner.png?raw=true)
+- **Service Provider Flow on Emergency Request:**
+  ![Service Provider Flow](https://github.com/<username>/ShebaBondhu/blob/master/images/serviceprovider.png?raw=true)
+
+## 4. User Interface
+- Homeowner Dashboard: Booking services, SOS button, service history
+- Service Provider Dashboard: Notifications of new requests, SOS alerts highlighted
+
+## 5. Usage
+- Homeowner login → dashboard → request services
+- Service Provider login → dashboard → accept jobs
+- SOS button → triggers urgent notifications
+## 6. Assets
+- Images: Homeowner flow diagram on SOS, service provider flow diagram on SOS
+- Sounds: Notification alert, SOS alert tone
+
+
 
