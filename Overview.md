@@ -45,6 +45,8 @@ At present, finding household service providers in Bangladesh often depends on w
 ## 4. User Interface
 - Homeowner Dashboard: Booking services, SOS button, service history
 - Service Provider Dashboard: Notifications of new requests, SOS alerts highlighted
+- Homeowner Dashboard(Searching):Search services,location,category.
+- Service Provider Dashboard(Searching):Services according to skills,ratings,locations,discover,booking.
 
 ## 5. Usage
 - Homeowner login → dashboard → request services
