@@ -1,4 +1,3 @@
-# ShebaBondhu
 # 1. Team and Title Details
 
 **Project Title:** ShebaBondhu – Household Service Booking Platform  
