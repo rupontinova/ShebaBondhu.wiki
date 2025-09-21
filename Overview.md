@@ -55,11 +55,11 @@ Diagrams
 - **Authentication Flow:**
   ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg)
 
-## 5. Usage
+# 5. Usage
 - Homeowner login → dashboard → request services
 - Service Provider login → dashboard → accept jobs
 - SOS button → triggers urgent notifications
-## 6. Assets
+# 6. Assets
 - Images: Homeowner flow diagram on SOS, service provider flow diagram on SOS
 - Sounds: Notification alert, SOS alert tone
 
