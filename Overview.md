@@ -26,6 +26,7 @@ Target Platform
 - **Secondary:** Web application  
 
 Visual Style  
+
 - Clean, modern, and intuitive UI/UX  
 - Bright, friendly color palette with emphasis on trust and reliability (e.g., blue, green, white)  
 - Minimalist icons and illustrations representing household services  
@@ -43,6 +44,8 @@ Visual Style
   ![Homeowner Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/HomeOwnerSos.jpg?raw=true)
 - **Service Provider Flow on Emergency Request:**
   ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/serviceProviderUionSOS.jpg?raw=true)
+- **Authentication Flow:**
+  ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg?raw=true)
 
 ## 4. User Interface
 - Homeowner Dashboard: Booking services, SOS button, service history
