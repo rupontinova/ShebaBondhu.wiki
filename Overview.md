@@ -10,10 +10,9 @@
 | 4      | Sadia Alam (SA)         | 2254901048  | QA / Documentation| Testing and wiki contributions |
 | 5      | Muttakin Mahmud (MM)    | 2254901120  | Assets & Integration| Icons, images, linking assets |
 
-## Short Description  
+# 2. Overview of the project.
 ShebaBondhu is a digital platform designed to make everyday household services in Bangladesh easily accessible, safe, and reliable. Users can quickly find, book, and track verified service providers such as electricians, plumbers, and cleaners, while local workers gain opportunities to connect with new customers and grow their income.
-
-## Purpose  
+ 
 At present, finding household service providers in Bangladesh often depends on word of mouth or unverified advertisements, which creates uncertainty and safety concerns. ShebaBondhu solves this by:  
 - Offering a one-stop mobile solution for booking trusted professionals.  
 - Providing verified service provider profiles with user ratings and reviews.  
@@ -22,11 +21,11 @@ At present, finding household service providers in Bangladesh often depends on w
 - Creating new opportunities for skilled local workers to reach more customers and build a fair reputation.  
 - Supporting package bookings for long-term arrangements such as regular maintenance.  
 
-## Target Platform  
+Target Platform  
 - **Primary:** Mobile application (Android & iOS)  
 - **Secondary:** Web application  
 
-## Visual Style  
+Visual Style  
 - Clean, modern, and intuitive UI/UX  
 - Bright, friendly color palette with emphasis on trust and reliability (e.g., blue, green, white)  
 - Minimalist icons and illustrations representing household services  
