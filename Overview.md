@@ -31,13 +31,21 @@ Visual Style
 - Bright, friendly color palette with emphasis on trust and reliability (e.g., blue, green, white)  
 - Minimalist icons and illustrations representing household services  
 - Smooth navigation focused on ease of use for all age groups  
-## 2. Project Flow Diagram Documentation
+
+# 3. Project Flow Diagram Documentation
 
 - **Project Flow Diagram:**
   ![Project Flow]()
 
-##  User Interfaces Diagram
-- - **Homeowner and Service Provider Searching**
+# 4. User Interface
+
+- Homeowner Dashboard: Booking services, SOS button, service history
+- Service Provider Dashboard: Notifications of new requests, SOS alerts highlighted
+- Homeowner Dashboard(Searching):Search services,location,category.
+- Service Provider Dashboard(Searching):Services according to skills,ratings,locations,discover,booking.
+
+Diagrams 
+- **Homeowner and Service Provider Searching**
   ![Searching UI](https://github.com/rupontinova/ShebaBondhu/blob/main/images/SearchingUI.jpg?raw=true)
 
 - **Homeowner Flow on Emergency Request:**
@@ -46,12 +54,6 @@ Visual Style
   ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/serviceProviderUionSOS.jpg?raw=true)
 - **Authentication Flow:**
   ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg)
-
-## 4. User Interface
-- Homeowner Dashboard: Booking services, SOS button, service history
-- Service Provider Dashboard: Notifications of new requests, SOS alerts highlighted
-- Homeowner Dashboard(Searching):Search services,location,category.
-- Service Provider Dashboard(Searching):Services according to skills,ratings,locations,discover,booking.
 
 ## 5. Usage
 - Homeowner login → dashboard → request services
