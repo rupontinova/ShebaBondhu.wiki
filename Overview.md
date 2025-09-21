@@ -45,7 +45,7 @@ Visual Style
 - **Service Provider Flow on Emergency Request:**
   ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/serviceProviderUionSOS.jpg?raw=true)
 - **Authentication Flow:**
-  ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg?raw=true)
+  ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg)
 
 ## 4. User Interface
 - Homeowner Dashboard: Booking services, SOS button, service history
