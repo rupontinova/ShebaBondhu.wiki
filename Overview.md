@@ -55,6 +55,7 @@ Diagrams
 - **Authentication Flow:**
   ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg)
 - **User Chatbox**
+![chatbox_UI_sadia](https://github.com/rupontinova/ShebaBondhu/blob/main/images/chatbox_UI_sadia.jpeg?raw=true)
 
 
 # 5. Usage
