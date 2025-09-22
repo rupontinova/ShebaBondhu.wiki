@@ -54,6 +54,8 @@ Diagrams
   ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/serviceProviderUionSOS.jpg?raw=true)
 - **Authentication Flow:**
   ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg)
+- **User Chatbox**
+![Chatbox_UI_by_SA](https://github.com/user-attachments/assets/41e2d8b8-ee72-4af1-a383-a63572ce80ad)
 
 # 5. Usage
 - Homeowner login → dashboard → request services
