@@ -35,7 +35,7 @@ Visual Style
 # 3. Project Flow Diagram Documentation
 
 - **Project Flow Diagram:**
-  [View Flow Diagram](flow_diagram_basic.svg)
+  [View Flow Diagram]([home_services_flowchart.mmd](https://github.com/rupontinova/ShebaBondhu/blob/main/home_services_flowchart.mmd))
 
 # 4. User Interface
 
