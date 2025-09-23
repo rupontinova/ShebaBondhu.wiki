@@ -35,7 +35,7 @@ Visual Style
 # 3. Project Flow Diagram Documentation
 
 - **Project Flow Diagram:**
-  ![Project Flow]()
+  [View Flow Diagram](flow_diagram_basic.svg)
 
 # 4. User Interface
 
