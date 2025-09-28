@@ -6,7 +6,7 @@ You can use either an `<iframe>` or an `<embed>` tag. An `<iframe>` is generally
 
 ### Using `<iframe>`
 ```html
-<iframe src="coding_standard_shebabondhu.pdf" width="100%" height="800px" style="border:none;">
+<iframe src="[coding_standard_shebabondhu.pdf](https://github.com/rupontinova/ShebaBondhu/blob/main/coding_standard_shebabondhu.pdf)" width="100%" height="800px" style="border:none;">
     <p>Your browser does not support iframes.</p>
 </iframe>
 ```
