@@ -5,7 +5,7 @@
 ---
 
 ## 1. Documentation Tool  
-- **Decision:** Nextra will be used for project documentation.  
+- **Decision:** JSDocs will be used for project documentation.  
 
 ## 2. Coding Standard  
 - **Decision:** Airbnb JavaScript Style Guide will be followed.  
@@ -19,5 +19,5 @@
 ---
 
 ## Decisions Needed  
-- Final confirmation on documentation structure in Nextra.  
+- Final confirmation on documentation structure in JSDocs.  
 - Agreement on enforcing Airbnb JavaScript coding style across the team.  
