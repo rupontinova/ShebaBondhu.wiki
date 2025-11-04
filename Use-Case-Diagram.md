@@ -1,1 +1,1 @@
-[Click Here to View Use Case Diagram](https://github.com/rupontinova/ShebaBondhu/blob/main/resources/Use_Case_Diagram_ShebaBondhu.pdf)
+[Click Here to View Use Case Diagram](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Use_Case_Diagram_ShebaBondhu.png?raw=true)
