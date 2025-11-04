@@ -6,7 +6,6 @@ This document outlines the database schema for our project, including all core e
 
 ## 🖼️ ERD Diagram
 
-> Replace the image below with your uploaded PNG
 
 ![Service Platform Database Schema](https://github.com/rupontinova/ShebaBondhu/blob/main/images/shebabondhu_schema.png)
 
