@@ -1,6 +1,6 @@
-# 📌 Database Schema — Service Platform
+# 📌 Database Schema
 
-This document outlines the database schema for the Service Platform, including all core entities and their relationships.
+This document outlines the database schema for our project, including all core entities and their relationships.
 
 ---
 
