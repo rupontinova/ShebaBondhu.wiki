@@ -10,7 +10,7 @@ Meeting Agenda – 3
 
 <p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;">
 <span style="font-size:11pt;font-family:'Courier New', monospace;">
-Date/Location: 04-November-2025 at 09:30 pm in Discord
+Date/Location: 04-November-2025 at 10:30 pm in Discord
 </span>
 </p>
 
