@@ -113,25 +113,25 @@ Actions
 <td>1</td>
 <td>Prepare comparison table for all testing tools</td>
 <td>SA, K, MM</td>
-<td>15/12/25</td>
+<td>15/11/25</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Document architectural pattern (MVVM)</td>
 <td>JA, RM</td>
-<td>15/12/25</td>
+<td>15/11/25</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Complete UI design draft</td>
 <td>SA, RM</td>
-<td>14/12/25</td>
+<td>14/11/25</td>
 </tr>
 <tr>
 <td>4</td>
 <td>Add testing strategy to SRS</td>
 <td>K, SA</td>
-<td>17/12/25</td>
+<td>17/11/25</td>
 </tr>
 <tr>
 <td>5</td>
