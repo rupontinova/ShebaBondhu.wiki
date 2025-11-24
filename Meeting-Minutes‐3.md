@@ -10,13 +10,13 @@ Meeting Minutes – 3
 
 <p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;">
 <span style="font-size:11pt;font-family:'Courier New', monospace;">
-Date/Location: 04-November-2025 from 09:30 pm to 10:00 pm in Discord
+Date/Location: 04-November-2025 from 10:30 pm to 11:00 pm in Discord
 </span>
 </p>
 
 <p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;">
 <span style="font-size:11pt;font-family:'Courier New', monospace;">
-Attendees: Kotha (K), Ruponti (RM), Sadia (SA), Muttakin (MM), Sinthia (SI)
+Attendees: Kotha (K), Ruponti (RM), Sadia (SA), Muttakin (MM)
 </span>
 </p>
 
