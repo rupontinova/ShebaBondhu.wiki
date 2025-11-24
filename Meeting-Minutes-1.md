@@ -1,4 +1,3 @@
-Welcome to the _ShebaBondhu_ wiki!
 
 <html>
 <body>
