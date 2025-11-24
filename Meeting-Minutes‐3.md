@@ -4,7 +4,7 @@
 
 <h1 dir="ltr" style="line-height:1.38;margin-top:24pt;margin-bottom:6pt;">
 <span style="font-size:23pt;font-family:'Courier New', monospace;font-weight:400;color:#000000;">
-Meeting Minutes – 2
+Meeting Minutes – 3
 </span>
 </h1>
 
@@ -16,7 +16,7 @@ Date/Location: 04-November-2025 from 09:30 pm to 10:00 pm in Discord
 
 <p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;">
 <span style="font-size:11pt;font-family:'Courier New', monospace;">
-Attendees: Kotha (K), Jawad (JA), Ruponti (RM), Sadia (SA), Muttakin (MM), Sinthia (SI)
+Attendees: Kotha (K), Ruponti (RM), Sadia (SA), Muttakin (MM), Sinthia (SI)
 </span>
 </p>
 
@@ -118,7 +118,7 @@ Actions
 <tr>
 <td>2</td>
 <td>Document architectural pattern (MVVM)</td>
-<td>JA, RM</td>
+<td>SA, RM</td>
 <td>15/11/25</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@ Actions
 <tr>
 <td>5</td>
 <td>Update GitHub Wiki sections</td>
-<td>MM, JA</td>
+<td>MM, K</td>
 <td>—</td>
 </tr>
 </tbody>
