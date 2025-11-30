@@ -209,16 +209,16 @@ graph TD
 
 Diagrams 
 - **Homeowner and Service Provider Searching**
-  ![Searching UI](https://github.com/rupontinova/ShebaBondhu/blob/main/images/SearchingUI.jpg?raw=true)
+  ![Searching UI](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/SearchingUI.jpg?raw=true)
 
 - **Homeowner Flow on Emergency Request:**
-  ![Homeowner Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/HomeOwnerSos.jpg?raw=true)
+  ![Homeowner Flow](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/HomeOwnerSos.jpg?raw=true)
 - **Service Provider Flow on Emergency Request:**
-  ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/serviceProviderUionSOS.jpg?raw=true)
+  ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/serviceProviderUionSOS.jpg?raw=true)
 - **Authentication Flow:**
-  ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/main/images/Auth_By_RM_UI.jpg)
+  ![Authentication Flow](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/Auth_By_RM_UI.jpg?raw=true)
 - **User Chatbox**
-![chatbox_UI_sadia](https://github.com/rupontinova/ShebaBondhu/blob/main/images/chatbox_UI_sadia.jpeg?raw=true)
+![chatbox_UI_sadia](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/chatbox_UI_sadia.jpeg?raw=true)
 
 
 # 5. Usage
