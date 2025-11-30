@@ -124,19 +124,19 @@ Actions
 <tr>
 <td>3</td>
 <td>Complete UI design draft</td>
-<td>SA, RM</td>
+<td>K, RM</td>
 <td>14/11/25</td>
 </tr>
 <tr>
 <td>4</td>
 <td>Add testing strategy to SRS</td>
-<td>K, SA</td>
+<td>K, MM</td>
 <td>17/11/25</td>
 </tr>
 <tr>
 <td>5</td>
 <td>Update GitHub Wiki sections</td>
-<td>MM, K</td>
+<td>SA, RM</td>
 <td>—</td>
 </tr>
 </tbody>
