@@ -213,9 +213,9 @@ Diagrams
 
 - **Homeowner Flow on Emergency Request:**
 
- (https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/HomeownerSos.jpg?raw=true)
+![Homeowner Sos](https://github.com/rupontinova/ShebaBondhu/blob/c00513fa76906f2e76fa5ea0fe7ebaa26d58a13d/images/UI/HomeownerSos.jpg?raw=true)
 - **Service Provider Flow on Emergency Request:**
-  ![Service Provider Flow](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/ServiceProviderSos.jpg?raw=true)
+ ![Service Provider SOS](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/c00513fa76906f2e76fa5ea0fe7ebaa26d58a13d/images/UI/ServiceProviderSos.jpg)
 - **Homeowner Flow on PackageBooking:**
 
  (https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/HomeOwnerPackageBookingSos.jpg?raw=true)
