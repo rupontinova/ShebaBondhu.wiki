@@ -210,6 +210,9 @@ graph TD
 Diagrams 
 - **Homeowner and Service Provider Searching**
   ![Home Service Searching UI](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/e295f7708c3a44702a5d848ab7b53e0f1448e462/images/UI/HomeServiceSearchingUI.jpg)
+- **Rating and Review**
+![Rating and Review UI](https://github.com/rupontinova/ShebaBondhu/raw/e295f7708c3a44702a5d848ab7b53e0f1448e462/images/UI/RatingReviewUI.jpg)
+
 - **Homeowner Flow on Emergency Request:**
 
 ![Homeowner Sos](https://github.com/rupontinova/ShebaBondhu/blob/c00513fa76906f2e76fa5ea0fe7ebaa26d58a13d/images/UI/HomeownerSos.jpg?raw=true)
