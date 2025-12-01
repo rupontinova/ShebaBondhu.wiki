@@ -1,0 +1,37 @@
+# Sheba Bondhu – Feature UI Designs
+
+This page showcases the Figma UI designs for the key features of the Sheba Bondhu platform. Each design includes a brief description.
+
+---
+
+## 1. SOS Feature UI
+**Description:**  
+The SOS feature allows homeowners and service providers to send urgent alerts. The UI provides a simple and accessible SOS button, notifications, and optional location sharing.
+
+**Figma UI:**  
+![After clicking SOS](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/afterclickingSos.png)
+![After selecting service](https://github.com/rupontinova/ShebaBondhu/blob/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/afterselectinservice.png?raw=true)
+![Confirmation of Booking](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/confirmationofbooking.png)
+![Confirmation of SOS Service](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/confirmationofsosservice.png)
+
+---
+
+## 2. Live Tracking UI
+**Description:**  
+Live Tracking allows homeowners to monitor the real-time location of service providers. The map updates dynamically and shows the provider’s movement.
+
+
+**Figma UI:**  
+![Live Tracking UI](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/livetracking/livetrack.png)
+---
+
+## 3. Package Booking UI
+**Description:**  
+Package Booking lets users select predefined service packages, schedule them, and confirm bookings. The UI ensures an easy and intuitive booking experience.
+
+**Figma UI:**  
+![Manage Booking of Provider](https://github.com/rupontinova/ShebaBondhu/raw/main/images/figmaUI/ServiceBooking/managebookingofprovider.png)
+![Providing Service Info](../images/figmaUI/ServiceBooking/providingserviceinfo.png)
+---
+
+>
