@@ -33,13 +33,14 @@ Package Booking lets users select predefined service packages, schedule them, an
 ![Service Booking Info](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/ServiceBooking/providingserviceinfo.png)
 ![Confirmation of Booking](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/confirmationofbooking.png)
 ---
-4. Package Booking UI
-### Rating Review UI
+## 4. Rating Review UI
+**Description:**  
 
 This image displays the user interface for the rating review feature, demonstrating how users can submit feedback and ratings within the ShebaBondhu application.
 
 ![Rating Review UI](https://github.com/rupontinova/ShebaBondhu/raw/0a5de38ac4e6694ec3e5736a941100aa82be567a/images/figmaUI/Rating/Rating_ReviewUI.jpg.png)
-5. Searching
+5. Searching UI
+**Description:**  
 The "Searching UI" shown above represents a user-friendly interface for searching within the ShebaBondhu application. 
 ![Searching UI](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/0a5de38ac4e6694ec3e5736a941100aa82be567a/images/figmaUI/Searching/Searching.png)
 >
