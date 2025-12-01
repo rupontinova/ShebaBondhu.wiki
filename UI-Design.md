@@ -11,7 +11,6 @@ The SOS feature allows homeowners and service providers to send urgent alerts. T
 **Figma UI:**  
 ![After clicking SOS](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/afterclickingSos.png)
 ![After selecting service](https://github.com/rupontinova/ShebaBondhu/blob/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/afterselectinservice.png?raw=true)
-![Confirmation of Booking](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/confirmationofbooking.png)
 ![Confirmation of SOS Service](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/confirmationofsosservice.png)
 
 ---
@@ -32,6 +31,7 @@ Package Booking lets users select predefined service packages, schedule them, an
 **Figma UI:**  
 ![Manage Booking of Provider](https://github.com/rupontinova/ShebaBondhu/raw/main/images/figmaUI/ServiceBooking/managebookingofprovider.png)
 ![Service Booking Info](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/ServiceBooking/providingserviceinfo.png)
+![Confirmation of Booking](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/SOS/confirmationofbooking.png)
 ---
 
 >
