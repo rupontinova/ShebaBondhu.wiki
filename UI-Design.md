@@ -31,8 +31,7 @@ Package Booking lets users select predefined service packages, schedule them, an
 
 **Figma UI:**  
 ![Manage Booking of Provider](https://github.com/rupontinova/ShebaBondhu/raw/main/images/figmaUI/ServiceBooking/managebookingofprovider.png)
-![Providing Service Info](../images/figmaUI/ServiceBooking/providingserviceinfo.png)
-
+![Service Booking Info](https://github.com/rupontinova/ShebaBondhu/raw/ed01010e46b77013193e5a32f7e6b6b76c41da9f/images/figmaUI/ServiceBooking/providingserviceinfo.png)
 ---
 
 >
