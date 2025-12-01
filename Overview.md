@@ -209,8 +209,7 @@ graph TD
 
 Diagrams 
 - **Homeowner and Service Provider Searching**
-  ![Searching UI](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/UI/SearchingUI.jpg?raw=true)
-
+  ![Home Service Searching UI](https://raw.githubusercontent.com/rupontinova/ShebaBondhu/e295f7708c3a44702a5d848ab7b53e0f1448e462/images/UI/HomeServiceSearchingUI.jpg)
 - **Homeowner Flow on Emergency Request:**
 
 ![Homeowner Sos](https://github.com/rupontinova/ShebaBondhu/blob/c00513fa76906f2e76fa5ea0fe7ebaa26d58a13d/images/UI/HomeownerSos.jpg?raw=true)
