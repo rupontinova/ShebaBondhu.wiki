@@ -9,6 +9,9 @@ This document outlines the database schema for our project, including all core e
 
 ![Service Platform Database Schema](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/images/Schema%20Diagram/shebabondhu_schema.png?raw=true)
 
+I updated (nov 06) the schema by removing several unnecessary tables and fixing the naming conventions based on proper singular–plural usage. The final polished version is now available in the wiki.
+
+
 ---
 
 ## 📚 Tables Overview
