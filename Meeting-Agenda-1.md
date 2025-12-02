@@ -3,7 +3,7 @@
 **Date/Location:** 10-September-2025 at 10:30 AM in Discord  
 **Chair:** Nova
 **Notetaker:** Sinthia
-**Attendees:** *To be listed during meeting*
+**Attendees:** Jawad, Kotha, Muttaki
 
 ---
 
