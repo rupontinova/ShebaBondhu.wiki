@@ -63,21 +63,21 @@ These screenshot showcases the "Profile Section" user interface from our ShebaBo
 ## 9. Chatbox UI
 **Description**
 These Screenshot shows the "ChatBox " user interface from ShebaBondhu.
-**HomeOwner**
+**HomeOwner:**
 ![customer](https://github.com/rupontinova/ShebaBondhu/blob/cdc54e423944f189b32afc6ba707e6553eb742ac/images/figmaUI/ChatBox/Chatbox_Customer.png?raw=true)
 
-**Service Provider**
+**Service Provider:**
 ![provider](https://github.com/rupontinova/ShebaBondhu/blob/cdc54e423944f189b32afc6ba707e6553eb742ac/images/figmaUI/ChatBox/Chatbox_Provider.png?raw=true)
 
-
+----
 
 ## 10. Notification UI
 These screenshot shows the "Notification" user interface section from ShebaBondhu.
-**Homeowner**
+**Homeowner:**
 ![notification](https://github.com/rupontinova/ShebaBondhu/blob/cdc54e423944f189b32afc6ba707e6553eb742ac/images/figmaUI/Notification/Notification_HomeOwner.png?raw=true)
 ![notification2](https://github.com/rupontinova/ShebaBondhu/blob/cdc54e423944f189b32afc6ba707e6553eb742ac/images/figmaUI/Notification/Notification_HomeOwner2.png)
 ![NotificationSetting](https://github.com/rupontinova/ShebaBondhu/blob/2489f7f7549527d8153352c1102d7b5f33ba0baf/images/figmaUI/Notification/Notification_settings_homeowner.png?raw=true)
-**Service Provider**
+**Service Provider:**
 ![notificationService](https://github.com/rupontinova/ShebaBondhu/blob/cdc54e423944f189b32afc6ba707e6553eb742ac/images/figmaUI/Notification/Notification_provider.png?raw=true)
 ![notificationService2](https://github.com/rupontinova/ShebaBondhu/blob/cdc54e423944f189b32afc6ba707e6553eb742ac/images/figmaUI/Notification/Notification_provider2.png?rate=true)
 ![notificationSetting2](https://github.com/rupontinova/ShebaBondhu/blob/2489f7f7549527d8153352c1102d7b5f33ba0baf/images/figmaUI/Notification/Notification_settings_Provider.png?raw=true)
