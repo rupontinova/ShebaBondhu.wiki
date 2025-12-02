@@ -1,1 +1,1 @@
-[Click Here to see the file!](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/resources/Documentation%20Tools/Documentation_tool_JSDoc.pdf)
+[Click Here to see the file!](https://github.com/rupontinova/ShebaBondhu/blob/1e2216ca795219dde8983dd49541fb900c4c89cc/resources/Documentation%20Tools/Documentation_tool_JSDoc.pdf?raw=true)
