@@ -48,4 +48,16 @@ The "Searching UI" shown above represents a user-friendly interface for searchin
 This screenshot showcases the "Service History" user interface from our ShebaBondhu platform. 
 ![Service History](https://github.com/rupontinova/ShebaBondhu/blob/main/images/figmaUI/ServiceHistory/Service%20History.png?raw=true)
 
+## 7. Authentication UI
+**Description:**  
+These screenshots showcase the "Authentication" user interface from our ShebaBondhu platform. 
+![Authentication](https://github.com/rupontinova/ShebaBondhu/blob/main/images/figmaUI/AuthUI/auth_homeowner_service_provider.png)
+![Authentication2](https://github.com/rupontinova/ShebaBondhu/blob/main/images/figmaUI/AuthUI/auth_single.png)
+
+## 8. Profile UI
+**Description:**  
+These screenshot showcases the "Profile Section" user interface from our ShebaBondhu platform. 
+![Profile](https://github.com/rupontinova/ShebaBondhu/blob/main/images/figmaUI/ProfileUI/profile_ui.png)
+
+
 >
